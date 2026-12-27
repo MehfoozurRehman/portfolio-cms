@@ -5,8 +5,8 @@
   "description": "A Strapi application",
   "scripts": {
     "develop": "strapi develop",
-    "start": "strapi start",
-    "build": "strapi build",
+    "start": "node initiate && strapi start",
+    "build": "node initiate && strapi build",
     "strapi": "strapi"
   },
   "devDependencies": {},
